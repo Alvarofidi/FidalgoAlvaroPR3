@@ -1,0 +1,101 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f6f6f6;
+}
+
+header {
+    background: #020202;
+    padding: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #2a75bb;
+    text-align: center;
+}
+
+nav {
+    background: #2a75bb;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 40px;
+}
+
+section {
+    text-align: center;
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #2a75bb;
+    color: white;
+    margin-top: 40px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background: rgb(67, 178, 212);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 5px rgba(0, 0, 0, .15);
+    text-decoration: none;
+    color: inherit;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .2);
+}
+
+.card img {
+    width: 100%;
+    display: block;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    object-position: center;
+}
+
+.card div {
+    text-align: center;
+    padding: 12px;
+    font-weight: bold;
+}
+
+.prod {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.prod img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
